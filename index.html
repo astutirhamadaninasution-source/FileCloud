@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FileCloud - Cloud Storage</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <aside class="sidebar">
+            <h2>☁ FileCloud</h2>
+
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#">My Files</a>
+                <a href="#">My Folder</a>
+                <a href="#">Shared Files</a>
+                <a href="#">Trash</a>
+            </nav>
+
+            <div class="profile">
+                <p>My Account</p>
+                <small>Pengguna FileCloud</small>
+            </div>
+        </aside>
+
+        <main class="main-content">
+
+            <header>
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Selamat datang di FileCloud!</p>
+                </div>
+                <button id="uploadBtn">+ Upload File</button>
+                <input type="file" id="fileInput" hidden>
+            </header>
+
+            <section class="stats">
+
+                <div class="stat-card">
+                    <h3>Total Files</h3>
+                    <h2 id="totalFiles">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Total Folders</h3>
+                    <h2>0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Storage Used</h3>
+                    <h2 id="storageUsed">0 MB</h2>
+                </div>
+
+            </section>
+
+            <section class="file-section">
+                <h2>My Files</h2>
+
+                <div id="fileList">
+                    <p>Belum ada file yang diunggah.</p>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
